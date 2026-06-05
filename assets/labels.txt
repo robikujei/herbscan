@@ -1,0 +1,22 @@
+0 Bay Leaf
+1 Bermuda Grass
+2 China Rose
+3 Chinese Motherwort
+4 Earleaf Acacia
+5 Eucalyptus
+6 Guava
+7 Henna
+8 Hill Glorybower
+9 Holy Basil
+10 Indian Pennywort
+11 Ivy Gourd
+12 Lemon
+13 Malabar Nut
+14 Marigold
+15 Moringa
+16 Neem
+17 Periwinkle
+18 Skunk Vine
+19 Star Fruit
+20 Thumbai
+21 Toothache Plant
